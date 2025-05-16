@@ -236,7 +236,7 @@ Essaie d’ouvrir le fichier nana.txt et d’en afficher les deux premières lig
 Essaie de stocker en mémoire la totalité du texte.
 
 #### Résolution
-Voir [implémentation dans une boucle](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours5/code/read_file_print.c)
+Voir [read_file_print.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours5/code/read_file_print.c)
 
 Compilation et exécution
 ```
