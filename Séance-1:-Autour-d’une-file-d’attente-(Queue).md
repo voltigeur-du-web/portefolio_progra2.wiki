@@ -45,15 +45,19 @@
       - [Objectifs rencontrés](#objectifs-rencontrés-9)
   - [4. Exercices supplémentaires](#4-exercices-supplémentaires)
     - [4.1 Exercice de compression de données](#41-exercice-de-compression-de-données)
+      - [Exercice](#exercice-10)
       - [Résolution](#résolution-10)
       - [Objectifs rencontrés](#objectifs-rencontrés-10)
     - [4.2 Chiffrement de données](#42-chiffrement-de-données)
+      - [Exercice](#exercice-11)
       - [Résolution](#résolution-11)
       - [Objectifs rencontrés](#objectifs-rencontrés-11)
     - [4.3 Calculatrice](#43-calculatrice)
+      - [Exercice](#exercice-12)
       - [Résolution](#résolution-12)
       - [Objectifs rencontrés](#objectifs-rencontrés-12)
     - [4.4 Bataille](#44-bataille)
+      - [Exercice](#exercice-13)
       - [Résolution](#résolution-13)
       - [Objectifs rencontrés](#objectifs-rencontrés-13)
   - [Auto-Evaluation de la séance](#auto-evaluation-de-la-séance)
@@ -85,7 +89,7 @@ influencer l’expérience de l’utilisateur du programme "manipulation_queue.c
 Sinon, pourquoi ?
 
 #### Résolution
-* [queue.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/fichiers/queue.h) donne quelques opérations et propriétés de la queue sans proposer d'implémentation concrète. Le header est à compléter pour avoir une utilisation valide de ``manipulation_queue.c``.
+* [queue.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/queue.h) donne quelques opérations et propriétés de la queue sans proposer d'implémentation concrète. Le header est à compléter pour avoir une utilisation valide de ``manipulation_queue.c``.
 * Plusieurs implémentations concrètes sont possibles mais l'expérience utilisateur reste semblable car les opérations et propriétés qui sont réellement utiles à l'utilisateur reste semblable entre plusieurs implémentations pour la même donnée abstraite
 
 #### Objectifs rencontrés
@@ -192,7 +196,7 @@ typedef struct chaine_s{
     struct chaine_s *next;
 } chaine_s;
 ```
-Voir [listes_chainees.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.c) et [listes_chainees.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/code/listes_chainees.h)
+Voir [listes_chainees.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.c) et [listes_chainees.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.h)
 
 #### Objectifs rencontrés
 * 1-Se remettre à flot avec les concepts de base du C vus au précédent quadrimestre : types,
@@ -345,7 +349,7 @@ gcc -o pile_tests.out pile_tests.c pile_chaine.c listes_chainees.c && ./pile_tes
 
 ## 4. Exercices supplémentaires
 ### 4.1 Exercice de compression de données
-[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/01_compression_données.pdf)
+#### [Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/01_compression_données.pdf)
 >La compression de données (sans pertes) est une méthode qui consiste à diminuer la taille des données
 tout en nous permettant de les récupérer au complet. Par exemple, si vous avez plusieurs boites en
 carton de taille variable, une façon de les "compresser" pourrait être de les mettre les unes dans
@@ -396,7 +400,7 @@ variables, expressions arithmétiques, conditions, boucles, chaines de caractèr
 structures, pointeurs
 
 ### 4.2 Chiffrement de données
-[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/02_chiffrement_donnees_utf8.pdf)
+#### [Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/02_chiffrement_donnees_utf8.pdf)
 >La cryptographie consiste généralement à prendre un texte (appelé texte clair) et à lui appliquer un
 algorithme de chiffrement avec des paramètres bien choisis. L’exécution de cet algorithme produit un
 texte qui semble ne plus avoir aucune signification (appelé texte chiffré). Le seul moyen de retrouver
@@ -452,7 +456,7 @@ gcc -o chiffrement.out chiffrement.c queue_chaine.c listes_chainees.c  && ./chif
 * 7-Utiliser les ADT "file d’attente" et "pile" pour résoudre des problèmes concrets en C
 
 ### 4.3 Calculatrice
-[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/03_calculatrice.pdf)
+#### [Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/03_calculatrice.pdf)
 >Réalisez un programme C qui implémente une calculatrice simple qui fonctionne de cette façon :
 >- L’utilisateur entre des nombres
 >- L’utilisateur entre un opérateur qui va s’appliquer aux derniers nombres (en fonction de l’opé-
@@ -486,7 +490,7 @@ Pour se faire, j'ai eu besoin de:
 
 
 ### 4.4 Bataille
-[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/04_bataille.pdf)
+#### [Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/04_bataille.pdf)
 
 >Voici la description du jeu de "Bataille Complexe" qu’il vous est demandé de réaliser. Il doit s’agir d’un
 programme C avec lequel on interagit en ligne de commande. D’abord, nous décrivons le jeu de base ;
