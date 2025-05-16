@@ -1,40 +1,39 @@
-# Séance 2 : Autour d’une file de priorité
-- [Séance 2 : Autour d’une file de priorité](#séance-2--autour-dune-file-de-priorité)
-  - [1. File de priorité](#1-file-de-priorité)
-    - [1.1. ADT File de priorité](#11-adt-file-de-priorité)
-      - [Exercice](#exercice)
-      - [Résolution](#résolution)
-      - [Objectifs rencontrés](#objectifs-rencontrés)
-    - [1.2. Passer une fonction en argument](#12-passer-une-fonction-en-argument)
-      - [Exercice](#exercice-1)
-      - [Résolution](#résolution-1)
-      - [Objectifs rencontrés](#objectifs-rencontrés-1)
-    - [1.3. Testez votre file de priorité](#13-testez-votre-file-de-priorité)
-      - [Exercice](#exercice-2)
-      - [Résolution](#résolution-2)
-      - [Objectifs rencontrés](#objectifs-rencontrés-2)
-    - [1.4. Implémenter votre file de priorité avec un type déjà vu](#14-implémenter-votre-file-de-priorité-avec-un-type-déjà-vu)
-      - [Exercice](#exercice-3)
-      - [Résolution](#résolution-3)
-      - [Objectifs rencontrés](#objectifs-rencontrés-3)
-    - [1.5. Implémenter une file de priorité avec heap / tas binaire](#15-implémenter-une-file-de-priorité-avec-heap--tas-binaire)
-      - [Exercice](#exercice-4)
-      - [Résolution](#résolution-4)
-      - [Objectifs rencontrés](#objectifs-rencontrés-4)
-  - [2 Programme de suggestion de livre](#2-programme-de-suggestion-de-livre)
-      - [Exercice](#exercice-5)
-      - [Résolution](#résolution-5)
-      - [Objectifs rencontrés](#objectifs-rencontrés-5)
-  - [Auto-Evaluation de la séance](#auto-evaluation-de-la-séance)
-    - [1. Comment agrandir et rétrécir un tableau avec une allocation dynamique de mémoire ?](#1-comment-agrandir-et-rétrécir-un-tableau-avec-une-allocation-dynamique-de-mémoire-)
-    - [2. Comment enlever le premier élément d'un tableau ?](#2-comment-enlever-le-premier-élément-dun-tableau-)
-    - [3. Comment ajouter un élément à la dernière position d'un tas binaire étant donné qu'on se fait une représentation sous forme d'arbre ?](#3-comment-ajouter-un-élément-à-la-dernière-position-dun-tas-binaire-étant-donné-quon-se-fait-une-représentation-sous-forme-darbre-)
-    - [4. Comment entrer des titres de film comprenant des blancs par interaction avec la console ?](#4-comment-entrer-des-titres-de-film-comprenant-des-blancs-par-interaction-avec-la-console-)
-  - [Notes en vracs](#notes-en-vracs)
-    - [\[ Prof \] Exemple de chaine circulaire doublement chainée](#-prof--exemple-de-chaine-circulaire-doublement-chainée)
-    - [Comprendre la priority queue](#comprendre-la-priority-queue)
-    - [\[ Prof \] Notion de Complexité](#-prof--notion-de-complexité)
-    - [\[ Prof \] Tas binaire](#-prof--tas-binaire)
+
+- [1. File de priorité](#1-file-de-priorité)
+  - [1.1. ADT File de priorité](#11-adt-file-de-priorité)
+    - [Exercice](#exercice)
+    - [Résolution](#résolution)
+    - [Objectifs rencontrés](#objectifs-rencontrés)
+  - [1.2. Passer une fonction en argument](#12-passer-une-fonction-en-argument)
+    - [Exercice](#exercice-1)
+    - [Résolution](#résolution-1)
+    - [Objectifs rencontrés](#objectifs-rencontrés-1)
+  - [1.3. Testez votre file de priorité](#13-testez-votre-file-de-priorité)
+    - [Exercice](#exercice-2)
+    - [Résolution](#résolution-2)
+    - [Objectifs rencontrés](#objectifs-rencontrés-2)
+  - [1.4. Implémenter votre file de priorité avec un type déjà vu](#14-implémenter-votre-file-de-priorité-avec-un-type-déjà-vu)
+    - [Exercice](#exercice-3)
+    - [Résolution](#résolution-3)
+    - [Objectifs rencontrés](#objectifs-rencontrés-3)
+  - [1.5. Implémenter une file de priorité avec heap / tas binaire](#15-implémenter-une-file-de-priorité-avec-heap--tas-binaire)
+    - [Exercice](#exercice-4)
+    - [Résolution](#résolution-4)
+    - [Objectifs rencontrés](#objectifs-rencontrés-4)
+- [2 Programme de suggestion de livre](#2-programme-de-suggestion-de-livre)
+    - [Exercice](#exercice-5)
+    - [Résolution](#résolution-5)
+    - [Objectifs rencontrés](#objectifs-rencontrés-5)
+- [Auto-Evaluation de la séance](#auto-evaluation-de-la-séance)
+  - [1. Comment agrandir et rétrécir un tableau avec une allocation dynamique de mémoire ?](#1-comment-agrandir-et-rétrécir-un-tableau-avec-une-allocation-dynamique-de-mémoire-)
+  - [2. Comment enlever le premier élément d'un tableau ?](#2-comment-enlever-le-premier-élément-dun-tableau-)
+  - [3. Comment ajouter un élément à la dernière position d'un tas binaire étant donné qu'on se fait une représentation sous forme d'arbre ?](#3-comment-ajouter-un-élément-à-la-dernière-position-dun-tas-binaire-étant-donné-quon-se-fait-une-représentation-sous-forme-darbre-)
+  - [4. Comment entrer des titres de film comprenant des blancs par interaction avec la console ?](#4-comment-entrer-des-titres-de-film-comprenant-des-blancs-par-interaction-avec-la-console-)
+- [Notes en vracs](#notes-en-vracs)
+  - [\[ Prof \] Exemple de chaine circulaire doublement chainée](#-prof--exemple-de-chaine-circulaire-doublement-chainée)
+  - [Comprendre la priority queue](#comprendre-la-priority-queue)
+  - [\[ Prof \] Notion de Complexité](#-prof--notion-de-complexité)
+  - [\[ Prof \] Tas binaire](#-prof--tas-binaire)
 
 
 
@@ -60,7 +59,7 @@ Ajoutez à la notation formelle une opération "peek", qui renvoie l’élément
 priorité mais ne modifie pas la file de priorité. Ajoutez-la ensuite à votre fichier entête.
 
 #### Résolution
-[Voir priority_queue.h](code/priority_queue.h)
+[Voir priority_queue.h](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/code/priority_queue.h)
 
 #### Objectifs rencontrés
 * 5-Comprendre le principe d’un type abstrait de données 
@@ -77,7 +76,7 @@ C printmap.c qui comportera les fonctions suivantes :
 >- Une fonction printmap qui ne renvoie rien, qui prend en argument un tableau d’entiers, sa taille et une fonction qui prend en argument un entier et renvoie un entier et qui modifie le tableau passé en argument en appliquant à chacun de ses éléments la fonction passée en argument, et l’affiche.
 
 #### Résolution
-[Voir printmap.c](code/printmap.c)
+[Voir printmap.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/code/printmap.c)
 
 Compilation et exécution:
 ```
@@ -98,7 +97,7 @@ s’il est réussi ou pas. Ça vous permettra, lorsque la file de priorité sera
 
 #### Résolution
 
-[Voir test.c](code/test.c)
+[Voir test.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/code/test.c)
 
 #### Objectifs rencontrés
 * 11-Étre capable d’écrire une suite de tests simples pour tester l’implémentation d’un ADT.
@@ -111,7 +110,7 @@ s’il est réussi ou pas. Ça vous permettra, lorsque la file de priorité sera
 tableau, liste chainée, file, pile. Trouvez ensuite quelqu’un qui l’a implémenté au moyen d’un autre
 type de données et évaluez, fonction par fonction, la différence de complexité temporelle et spatiale.
 #### Résolution
-Avec tableau: [voir pq_tableau.c](pq_tableau.c)
+Avec tableau: [voir pq_tableau.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/code/pq_tableau.c)
 
 Compilation et exécution des tests (Tous les tests passent):
 ```
@@ -140,7 +139,7 @@ Compare l’efficacité de cette façon d’implémenter la file de priorité av
 précédente. Que constates-tu ?
 
 #### Résolution
-[Voir pq_tasbinaire.c](code/pq_tasbinaire.c)
+[Voir pq_tasbinaire.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/code/pq_tasbinaire.c)
 
 Compilation et exécution des tests (Tous les tests passent):
 ```
@@ -166,7 +165,7 @@ chaque livre basée sur l’année et le nombre de pages, et qui est modifiée �
 nouveau livre est ajouté pour le rendre de plus en plus prioritaire.
 
 #### Résolution
-[Voir bibliotheque.c](code/bibliotheque.c)
+[Voir bibliotheque.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/code/bibliotheque.c)
 
 ```
 gcc -o bibliotheque.out bibliotheque.c pq_tasbinaire.c  && ./bibliotheque.out
@@ -200,7 +199,7 @@ Puis, il faut également nettoyé le tampon d'entrée console après sa premièr
 ## Notes en vracs
 
 ### [ Prof ] Exemple de chaine circulaire doublement chainée
-[Voir code](liste%20chainee%20double.c) 
+[Voir code](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours2/liste%20chainee%20double.c) 
 
 * `->` est synonyme de `(*tete).taille`
 
