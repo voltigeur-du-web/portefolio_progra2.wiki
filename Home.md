@@ -2,7 +2,7 @@
 ## Portefolio de Pierre-André Marchand
 ### Table des matières
 
-[Séance 1](cours1/cours1_notes.md)
+[Séance 1](./cours1/cours1_notes.md)
 
 [Séance 2](cours2/cours2_notes.md)
 
