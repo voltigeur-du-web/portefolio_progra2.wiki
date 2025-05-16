@@ -295,10 +295,6 @@ La hauteur d'une branche étant le nombre de noeud jusqu'au branche.
 
 Voir [implémentation](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/deprecate/Dict_balance.c)
 
-Exécution des tests par: `gcc -o tests_Dict_balance.out tests_Dict_balance.c Dict_balance.c && ./tests_Dict_balance.out`
-
-
-
 #### [ Recherche ] Notes supplémentaires sur arbre AVL
 Un arbre AVL est un type d'arbre binaire de recherche auto-équilibré. Il a été nommé d'après ses inventeurs, Georgy Adelson-Velsky et Evgenii Landis, qui l'ont décrit pour la première fois en 1962. La particularité d'un arbre AVL est qu'il maintient automatiquement sa hauteur équilibrée, ce qui garantit que les opérations de recherche, d'insertion et de suppression s'effectuent en temps logarithmique 
 O(log n), où n est le nombre de nœuds dans l'arbre.
