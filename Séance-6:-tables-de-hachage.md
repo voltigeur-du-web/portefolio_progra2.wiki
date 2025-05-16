@@ -193,8 +193,8 @@ Compilation et exécution des tests (tous les tests passent)
 gcc -o tests_Hash_table.out tests_Hash_table.c Hash_table.c listes_chainees_dict.c && ./tests_Hash_t
 ```
 Dépend d'une implémentation de la liste chaînée incluant une clé (chaîne de caractère) et une valeur entière
-* Voir [implémentation de la listes chainees](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours5/code/listes_chainees_dict.c)
-* Voir [tests sur la hash table](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours5/code/tests_list_chainees_dict.c)
+* Voir [implémentation de la liste chaînée](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours5/code/listes_chainees_dict.c)
+* Voir [tests sur la liste chaînée](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours5/code/tests_list_chainees_dict.c)
 
 Compilation et exécution des tests pour la liste chaînées (tous les tests passent)
 ```
