@@ -85,7 +85,7 @@ influencer l’expérience de l’utilisateur du programme "manipulation_queue.c
 Sinon, pourquoi ?
 
 #### Résolution
-* [queue.h](fichiers/queue.h) donne quelques opérations et propriétés de la queue sans proposer d'implémentation concrète. Le header est à compléter pour avoir une utilisation valide de ``manipulation_queue.c``.
+* [queue.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/fichiers/queue.h) donne quelques opérations et propriétés de la queue sans proposer d'implémentation concrète. Le header est à compléter pour avoir une utilisation valide de ``manipulation_queue.c``.
 * Plusieurs implémentations concrètes sont possibles mais l'expérience utilisateur reste semblable car les opérations et propriétés qui sont réellement utiles à l'utilisateur reste semblable entre plusieurs implémentations pour la même donnée abstraite
 
 #### Objectifs rencontrés
@@ -192,7 +192,7 @@ typedef struct chaine_s{
     struct chaine_s *next;
 } chaine_s;
 ```
-Voir [listes_chainees.c](code/listes_chainees.c) et [listes_chainees.h](code/listes_chainees.h)
+Voir [listes_chainees.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.c) et [listes_chainees.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/code/listes_chainees.h)
 
 #### Objectifs rencontrés
 * 1-Se remettre à flot avec les concepts de base du C vus au précédent quadrimestre : types,
@@ -216,14 +216,14 @@ fois quelque chose du type:
 
 #### Résolution
 
-* Voir [queue_tests.c](code/queue_tests.c).
+* Voir [queue_tests.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/queue_tests.c).
 
-Tous les tests passent pour [queue_tableau.c](code/queue_tableau.c) en compilant:
+Tous les tests passent pour [queue_tableau.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/queue_tableau.c) en compilant:
 ```
 gcc -o queue_tests.out queue_tests.c queue_tableau.c && ./queue_tests.out
 ```
 
-Tous les tests passent pour [queue_chaine.c](code/queue_chaine.c) en compilant:
+Tous les tests passent pour [queue_chaine.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/queue_chaine.c) en compilant:
 ```
 gcc -o queue_tests.out queue_tests.c queue_chaine.c listes_chainees.c && ./queue_tests.out
 ```
@@ -244,7 +244,7 @@ Déterminez les avantages et inconvénients de chacune de ces deux implémentati
 
 **Implémentation avec un tableau**
 
-[Voir queue_tableau.c](code/queue_tableau.c)
+[Voir queue_tableau.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/queue_tableau.c)
 
 Compilation avec tests: 
 ```
@@ -253,7 +253,7 @@ gcc -o queue_tests.out queue_tests.c queue_tableau.c && ./queue_tests.out
 
 **Implémentation avec une chaine double**
 
-[Voir queue_chaine.c](code/queue_chaine.c)
+[Voir queue_chaine.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/queue_chaine.c)
 
 Se base sur une liste doublement chainée:
 * Création d'un en-tête: `listes_chainees.h` avec toutes les fonctions pour manipuler et display des listes
@@ -305,7 +305,7 @@ fonctions, indiquez bien ses préconditions et postconditions.
 
 #### Résolution
 
-[Voir pile.h](code/pile.h)
+[Voir pile.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/pile.h)
 
 #### Objectifs rencontrés
 
@@ -322,7 +322,7 @@ de tableaux et au moyen de listes chainées (simplement, ou doublement, ou circu
 
 **Implémentation avec un tableau**
 
-[Voir pile_tableau.c](code/pile_tableau.c)
+[Voir pile_tableau.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/pile_tableau.c)
 
 Compilation avec fichier tests:
 
@@ -332,7 +332,7 @@ gcc -o pile_tests.out pile_tests.c pile_tableau.c && ./pile_tests.out
 
 **Implémentation avec une chaine double**
 
-[Voir pile_chaine.c](code/pile_chaine.c)
+[Voir pile_chaine.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/pile_chaine.c)
 
 ```
 gcc -o pile_tests.out pile_tests.c pile_chaine.c listes_chainees.c && ./pile_tests.out
@@ -345,7 +345,7 @@ gcc -o pile_tests.out pile_tests.c pile_chaine.c listes_chainees.c && ./pile_tes
 
 ## 4. Exercices supplémentaires
 ### 4.1 Exercice de compression de données
-[#### Exercice](fichiers/01_compression_données.pdf)
+[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/01_compression_données.pdf)
 >La compression de données (sans pertes) est une méthode qui consiste à diminuer la taille des données
 tout en nous permettant de les récupérer au complet. Par exemple, si vous avez plusieurs boites en
 carton de taille variable, une façon de les "compresser" pourrait être de les mettre les unes dans
@@ -382,7 +382,7 @@ affichera par exemple :
 
 #### Résolution
 
-[Voir compression_tableau.c](code/compression_tableau.c)
+[Voir compression_tableau.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/compression_tableau.c)
 
 Compilation et exécution:
 ```
@@ -396,7 +396,7 @@ variables, expressions arithmétiques, conditions, boucles, chaines de caractèr
 structures, pointeurs
 
 ### 4.2 Chiffrement de données
-[#### Exercice](fichiers/02_chiffrement_donnees_utf8.pdf)
+[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/02_chiffrement_donnees_utf8.pdf)
 >La cryptographie consiste généralement à prendre un texte (appelé texte clair) et à lui appliquer un
 algorithme de chiffrement avec des paramètres bien choisis. L’exécution de cet algorithme produit un
 texte qui semble ne plus avoir aucune signification (appelé texte chiffré). Le seul moyen de retrouver
@@ -440,7 +440,7 @@ Queue_t chiffrer(Queue_t iv, Queue_t plaintext);
 ````
 #### Résolution
 
-[Voir chiffrement.c](code/chiffrement.c)
+[Voir chiffrement.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/chiffrement.c)
 
 Compilation et exécution:
 ```
@@ -452,7 +452,7 @@ gcc -o chiffrement.out chiffrement.c queue_chaine.c listes_chainees.c  && ./chif
 * 7-Utiliser les ADT "file d’attente" et "pile" pour résoudre des problèmes concrets en C
 
 ### 4.3 Calculatrice
-[#### Exercice](fichiers/03_calculatrice.pdf)
+[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/03_calculatrice.pdf)
 >Réalisez un programme C qui implémente une calculatrice simple qui fonctionne de cette façon :
 >- L’utilisateur entre des nombres
 >- L’utilisateur entre un opérateur qui va s’appliquer aux derniers nombres (en fonction de l’opé-
@@ -467,7 +467,7 @@ Veillez à employer la pile (Stack) que vous avez implémentée lors de la séan
 
 #### Résolution
 
-[Voir calculatrice.c](code/calculatrice.c)
+[Voir calculatrice.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/calculatrice.c)
 
 Compilation et exécution:
 ```
@@ -486,7 +486,7 @@ Pour se faire, j'ai eu besoin de:
 
 
 ### 4.4 Bataille
-[#### Exercice](fichiers/04_bataille.pdf)
+[#### Exercice](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/fichiers/04_bataille.pdf)
 
 >Voici la description du jeu de "Bataille Complexe" qu’il vous est demandé de réaliser. Il doit s’agir d’un
 programme C avec lequel on interagit en ligne de commande. D’abord, nous décrivons le jeu de base ;
@@ -545,14 +545,14 @@ ambiguïtés éventuelles de l’énoncé.
 
 #### Résolution
 
-* [Voir jeu de base](code/bataille_base.c)
+* [Voir jeu de base](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/bataille_base.c)
   * Compilation et exécution:
 ```
 gcc -o bataille_base.out bataille_base.c queue_chaine.c pile_chaine.c listes_chainees.c  && ./bataille_base.out
 ```
 
 
-* [Voir jeu avec extension](code/bataille_extensions.c)
+* [Voir jeu avec extension](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/bataille_extensions.c)
   * Compilation et exécution:
 ```
 gcc -o bataille_extensions.out bataille_extensions.c queue_chaine.c pile_chaine.c listes_chainees.c  && ./bataille_extensions.out
