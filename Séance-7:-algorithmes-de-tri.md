@@ -1,4 +1,12 @@
-# Cours 6
+
+- [Introduction](#introduction)
+- [1. Tri à gobelet](#1-tri-à-gobelet)
+- [2. Complexité](#2-complexité)
+- [3. Tri à bulles](#3-tri-à-bulles)
+- [4. Tri par sélection](#4-tri-par-sélection)
+- [5. Tri par insertion](#5-tri-par-insertion)
+- [6. Quick Sort](#6-quick-sort)
+- [8. Tri par tas](#8-tri-par-tas)
 
 ## Introduction
 

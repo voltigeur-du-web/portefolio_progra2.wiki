@@ -1,48 +1,47 @@
-# Séance 4: tableaux associatifs et arbres de recherches
-- [Séance 4: tableaux associatifs et arbres de recherches](#séance-4-tableaux-associatifs-et-arbres-de-recherches)
-  - [1. ADT Dictionnaire / Tableau associatif](#1-adt-dictionnaire--tableau-associatif)
-    - [1.1 Opération sur un tableau associatif](#11-opération-sur-un-tableau-associatif)
-      - [Exercice](#exercice)
-      - [Résolution](#résolution)
-      - [Objectifs rencontrés](#objectifs-rencontrés)
-    - [1.2 Définition formelle du T.A.](#12-définition-formelle-du-ta)
-      - [Exercice](#exercice-1)
-      - [Résolution](#résolution-1)
-      - [Objectifs rencontrés](#objectifs-rencontrés-1)
-    - [1.3 Tests du tableau associatif](#13-tests-du-tableau-associatif)
-      - [Exercice](#exercice-2)
-      - [Résolution](#résolution-2)
-      - [Objectifs rencontrés](#objectifs-rencontrés-2)
-  - [2. Arbre binaire de recherche](#2-arbre-binaire-de-recherche)
-    - [2.1. Implémenter un tableau associatif avec un arbre binaire de recherche](#21-implémenter-un-tableau-associatif-avec-un-arbre-binaire-de-recherche)
-      - [Exercice](#exercice-3)
-      - [Résolution](#résolution-3)
-      - [Objectifs rencontrés](#objectifs-rencontrés-3)
-    - [2.2 Complexité](#22-complexité)
-      - [Exercice](#exercice-4)
-      - [Résolution](#résolution-4)
-      - [Objectifs rencontrés](#objectifs-rencontrés-4)
-    - [2.3 Déséquilibre](#23-déséquilibre)
-      - [Exercice](#exercice-5)
-      - [Résolution](#résolution-5)
-      - [Objectifs rencontrés](#objectifs-rencontrés-5)
-    - [2.4.Rééquilibre et arbre AVL](#24rééquilibre-et-arbre-avl)
-      - [Exercice](#exercice-6)
-      - [Résolution](#résolution-6)
-      - [Objectifs rencontrés](#objectifs-rencontrés-6)
-    - [3. Annuaire](#3-annuaire)
-      - [Exercice](#exercice-7)
-      - [Résolution](#résolution-7)
-      - [Objectifs rencontrés](#objectifs-rencontrés-7)
-  - [Auto-évaluation de la séance](#auto-évaluation-de-la-séance)
-      - [Difficulté de l'implémentation et importance des tests unitaires](#difficulté-de-limplémentation-et-importance-des-tests-unitaires)
-      - [Difficultés avec les entrées de string avec des whitespaces](#difficultés-avec-les-entrées-de-string-avec-des-whitespaces)
-      - [Limitation dans la taille des numéros](#limitation-dans-la-taille-des-numéros)
-  - [Notes en vrac](#notes-en-vrac)
-    - [\[ Prof \] Introductions](#-prof--introductions)
-    - [\[ Prof \] Implémentation en arbre binaire de recherche](#-prof--implémentation-en-arbre-binaire-de-recherche)
-      - [\[ Recherche \] Notes supplémentaires sur arbre AVL](#-recherche--notes-supplémentaires-sur-arbre-avl)
-    - [\[ Perso / Recherche \] Opérateur ternaire en C](#-perso--recherche--opérateur-ternaire-en-c)
+
+- [1. ADT Dictionnaire / Tableau associatif](#1-adt-dictionnaire--tableau-associatif)
+  - [1.1 Opération sur un tableau associatif](#11-opération-sur-un-tableau-associatif)
+    - [Exercice](#exercice)
+    - [Résolution](#résolution)
+    - [Objectifs rencontrés](#objectifs-rencontrés)
+  - [1.2 Définition formelle du T.A.](#12-définition-formelle-du-ta)
+    - [Exercice](#exercice-1)
+    - [Résolution](#résolution-1)
+    - [Objectifs rencontrés](#objectifs-rencontrés-1)
+  - [1.3 Tests du tableau associatif](#13-tests-du-tableau-associatif)
+    - [Exercice](#exercice-2)
+    - [Résolution](#résolution-2)
+    - [Objectifs rencontrés](#objectifs-rencontrés-2)
+- [2. Arbre binaire de recherche](#2-arbre-binaire-de-recherche)
+  - [2.1. Implémenter un tableau associatif avec un arbre binaire de recherche](#21-implémenter-un-tableau-associatif-avec-un-arbre-binaire-de-recherche)
+    - [Exercice](#exercice-3)
+    - [Résolution](#résolution-3)
+    - [Objectifs rencontrés](#objectifs-rencontrés-3)
+  - [2.2 Complexité](#22-complexité)
+    - [Exercice](#exercice-4)
+    - [Résolution](#résolution-4)
+    - [Objectifs rencontrés](#objectifs-rencontrés-4)
+  - [2.3 Déséquilibre](#23-déséquilibre)
+    - [Exercice](#exercice-5)
+    - [Résolution](#résolution-5)
+    - [Objectifs rencontrés](#objectifs-rencontrés-5)
+  - [2.4.Rééquilibre et arbre AVL](#24rééquilibre-et-arbre-avl)
+    - [Exercice](#exercice-6)
+    - [Résolution](#résolution-6)
+    - [Objectifs rencontrés](#objectifs-rencontrés-6)
+  - [3. Annuaire](#3-annuaire)
+    - [Exercice](#exercice-7)
+    - [Résolution](#résolution-7)
+    - [Objectifs rencontrés](#objectifs-rencontrés-7)
+- [Auto-évaluation de la séance](#auto-évaluation-de-la-séance)
+    - [Difficulté de l'implémentation et importance des tests unitaires](#difficulté-de-limplémentation-et-importance-des-tests-unitaires)
+    - [Difficultés avec les entrées de string avec des whitespaces](#difficultés-avec-les-entrées-de-string-avec-des-whitespaces)
+    - [Limitation dans la taille des numéros](#limitation-dans-la-taille-des-numéros)
+- [Notes en vrac](#notes-en-vrac)
+  - [\[ Prof \] Introductions](#-prof--introductions)
+  - [\[ Prof \] Implémentation en arbre binaire de recherche](#-prof--implémentation-en-arbre-binaire-de-recherche)
+    - [\[ Recherche \] Notes supplémentaires sur arbre AVL](#-recherche--notes-supplémentaires-sur-arbre-avl)
+  - [\[ Perso / Recherche \] Opérateur ternaire en C](#-perso--recherche--opérateur-ternaire-en-c)
 
 
 ## 1. ADT Dictionnaire / Tableau associatif
@@ -130,8 +129,8 @@ utilisations des opérations définies précédemment pour vérifier que votre i
 fonctionne correctement.
 
 #### Résolution
-Voir [header](code/Dict.h)
-Voir [tests](code/tests_Dict_arbre-binaire-simple.c)
+Voir [header](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/Dict.h)
+Voir [tests](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/tests_Dict_arbre-binaire-simple.c)
 
 #### Objectifs rencontrés
 * 3-Comprendre la différence entre les fichiers .c et les fichier d’entête .h et être capables, lors de l’écriture d’un programme, de jongler entre les deux
@@ -147,9 +146,9 @@ Voir [tests](code/tests_Dict_arbre-binaire-simple.c)
 > tableau associatif et une fonction pour supprimer le tableau associatif et libérer la mémoire allouée).
 
 #### Résolution
-Voir [Dict_arbre-binaire-simple.c](code/Dict_arbre-binaire-simple.c)
+Voir [Dict_arbre-binaire-simple.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/Dict_arbre-binaire-simple.c)
 
-Notez qu'il existe des fonction auxiliaires communes avec les fonction d'équilibrage d'arbre présent dans [utils_Dict.c](code/utils_Dict.c)
+Notez qu'il existe des fonction auxiliaires communes avec les fonction d'équilibrage d'arbre présent dans [utils_Dict.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/utils_Dict.c)
 
 Compilation et exécution des tests (tous les tests passent)
 ````
@@ -201,7 +200,7 @@ d’ajout, de suppression et de rotation, on recalcule la hauteur de certains n�
 Modifiez votre arbre binaire de recherche pour garantir qu’il soit toujours équilibré.
 
 #### Résolution
-Voir fonction ``balance_tree`` dans [utils_Dict_balance.c](code/utils_Dict_balance.c)
+Voir fonction ``balance_tree`` dans [utils_Dict_balance.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/utils_Dict_balance.c)
 
 Compilation et exécution des tests (notamment sur les fonctions auxiliaires d'équilibrage)
 ````
@@ -222,7 +221,7 @@ modifier le numéro à partir d’un nom donné. Faites usage d’un tableau ass
 précédemment.
 
 #### Résolution
-Voir [annuaire.c](code/annuaire.c)
+Voir [annuaire.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/annuaire.c)
 
 Compilation et exécution des tests (notamment sur les fonctions auxiliaires d'équilibrage)
 ````
@@ -237,9 +236,9 @@ gcc -o annuaire.out annuaire.c Dict_arbre-binaire-simple.c utils_Dict_balance.c 
 #### Difficulté de l'implémentation et importance des tests unitaires
 La fonction `balance_tree` se base sur un fonction récursive `balance_node` qui parcours l'arbre de la racine aux feuilles et met à jour les hauteurs à chaque rotation de noeuds. 
 
-Ma première approche était de partir des feuilles et de remonter vers la racine. Pour cela, j'utilisais une file de priorité où la priorité était la hauteur du noeud et la valeur était le pointeur du noeud (Voir [implémentation](code/pq_tasbinaire_pointeur.c)). En effet, une PQ était attachée à tree->order. Une deuxième PQ temporaire servait à récupérer temporairement les noeuds déjà triés. Lors de l'ajout ou du retrait d'un élément de l'arbre, la PQ tree->order devait également se mettre à jour.
+Ma première approche était de partir des feuilles et de remonter vers la racine. Pour cela, j'utilisais une file de priorité où la priorité était la hauteur du noeud et la valeur était le pointeur du noeud (Voir [implémentation](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/pq_tasbinaire_pointeur.c)). En effet, une PQ était attachée à tree->order. Une deuxième PQ temporaire servait à récupérer temporairement les noeuds déjà triés. Lors de l'ajout ou du retrait d'un élément de l'arbre, la PQ tree->order devait également se mettre à jour.
 
-Vu la complexité de l'implementation, j'ai attaché une importance aux tests où l'implémentation de la PQ était testé [ici](code/tests_priority_queue_pointeur.c) et l'implémentation de l'arbre avec correction de l'équilibre est testée [ici](code/tests_Dict_balance.c).
+Vu la complexité de l'implementation, j'ai attaché une importance aux tests où l'implémentation de la PQ était testé [ici](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/tests_priority_queue_pointeur.c) et l'implémentation de l'arbre avec correction de l'équilibre est testée [ici](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/tests_Dict_balance.c).
 
 Cependant, dans cette approche, j'ai été confronté à des problèmes de segmentation fault. Au lieu de partir des feuilles, l'utilisation d'une fonction récursive en partant de la racine m'a permis d'obtenir l'effet attendu.
 
@@ -294,7 +293,7 @@ Si une branche de l'arbre est plus remplie alors l'arbre est déséquilibré. On
 La hauteur d'une branche étant le nombre de noeud jusqu'au branche.
 
 
-Voir [implémentation](code/Dict_balance.c)
+Voir [implémentation](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/code/Dict_balance.c)
 Exécution des tests par: `gcc -o tests_Dict_balance.out tests_Dict_balance.c Dict_balance.c && ./tests_Dict_balance.out`
 
 

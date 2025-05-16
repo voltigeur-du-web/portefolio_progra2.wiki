@@ -1,28 +1,27 @@
-# Séance 3: Utilisation de listes chaînées, files d'attente, piles, files de priorité
-- [Séance 3: Utilisation de listes chaînées, files d'attente, piles, files de priorité](#séance-3-utilisation-de-listes-chaînées-files-dattente-piles-files-de-priorité)
-  - [1. Des fighters](#1-des-fighters)
-    - [Exercice](#exercice)
-    - [Résolution](#résolution)
-    - [Objectifs rencontrés](#objectifs-rencontrés)
-  - [2. Les tirs](#2-les-tirs)
-    - [Exercice](#exercice-1)
-    - [Résolution](#résolution-1)
-    - [Objectifs rencontrés](#objectifs-rencontrés-1)
-  - [3. Résurrection et fin du jeu](#3-résurrection-et-fin-du-jeu)
-    - [Exercice](#exercice-2)
-    - [Résolution](#résolution-2)
-    - [Objectifs rencontrés](#objectifs-rencontrés-2)
-  - [Auto-Evaluation de la séance](#auto-evaluation-de-la-séance)
-    - [Comment générer des fighters ?](#comment-générer-des-fighters-)
-    - [Comment positionner et déplacer les fighters dans un espace ?](#comment-positionner-et-déplacer-les-fighters-dans-un-espace-)
-    - [Dans le combat de base, comment gérer les fighters K.O. ?](#dans-le-combat-de-base-comment-gérer-les-fighters-ko-)
-    - [Dans le combat de base, comment ajouter des fighters en cours de partie ?](#dans-le-combat-de-base-comment-ajouter-des-fighters-en-cours-de-partie-)
-    - [Dans le combat par tir, comment gérer les tireurs et les blessés ?](#dans-le-combat-par-tir-comment-gérer-les-tireurs-et-les-blessés-)
-    - [Comment gérer les résurrections et le classement finale ?](#comment-gérer-les-résurrections-et-le-classement-finale-)
-    - [Erreur non déterministe](#erreur-non-déterministe)
-  - [Notes en vrac](#notes-en-vrac)
-    - [\[ Prof \] .h vs .c](#-prof--h-vs-c)
-    - [Type générique pour réutiliser une fonction copy\_stats](#type-générique-pour-réutiliser-une-fonction-copy_stats)
+
+- [1. Des fighters](#1-des-fighters)
+  - [Exercice](#exercice)
+  - [Résolution](#résolution)
+  - [Objectifs rencontrés](#objectifs-rencontrés)
+- [2. Les tirs](#2-les-tirs)
+  - [Exercice](#exercice-1)
+  - [Résolution](#résolution-1)
+  - [Objectifs rencontrés](#objectifs-rencontrés-1)
+- [3. Résurrection et fin du jeu](#3-résurrection-et-fin-du-jeu)
+  - [Exercice](#exercice-2)
+  - [Résolution](#résolution-2)
+  - [Objectifs rencontrés](#objectifs-rencontrés-2)
+- [Auto-Evaluation de la séance](#auto-evaluation-de-la-séance)
+  - [Comment générer des fighters ?](#comment-générer-des-fighters-)
+  - [Comment positionner et déplacer les fighters dans un espace ?](#comment-positionner-et-déplacer-les-fighters-dans-un-espace-)
+  - [Dans le combat de base, comment gérer les fighters K.O. ?](#dans-le-combat-de-base-comment-gérer-les-fighters-ko-)
+  - [Dans le combat de base, comment ajouter des fighters en cours de partie ?](#dans-le-combat-de-base-comment-ajouter-des-fighters-en-cours-de-partie-)
+  - [Dans le combat par tir, comment gérer les tireurs et les blessés ?](#dans-le-combat-par-tir-comment-gérer-les-tireurs-et-les-blessés-)
+  - [Comment gérer les résurrections et le classement finale ?](#comment-gérer-les-résurrections-et-le-classement-finale-)
+  - [Erreur non déterministe](#erreur-non-déterministe)
+- [Notes en vrac](#notes-en-vrac)
+  - [\[ Prof \] .h vs .c](#-prof--h-vs-c)
+  - [Type générique pour réutiliser une fonction copy\_stats](#type-générique-pour-réutiliser-une-fonction-copy_stats)
 
 
 ## 1. Des fighters
@@ -52,7 +51,7 @@ moyenne des PV des fighters encore là.
 de prendre le temps de lire ce qui est affiché en console.
 
 ### Résolution
-[Voir fighters_base.c](code/fighters_base.c)
+[Voir fighters_base.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours3/code/fighters_base.c)
 
 Compilation et exécution
 ```
@@ -77,7 +76,7 @@ position perd des PV en fonction de la puissance du tir. À chaque tir effectué
 un point de vitesse.
 
 ### Résolution
-[Voir fighters_tir.c](code/fighters_tir.c)
+[Voir fighters_tir.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours3/code/fighters_tir.c)
 
 Compilation et exécution
 ```
@@ -99,7 +98,7 @@ remis dans la partie avec la moyenne des points de vie des autres. Puis l’avan
 celui qui a gagné, puis le dernier mort, l’avant-dernier mort etc.
 
 ### Résolution
-[Voir fighters_tir.c](code/fighters_tir.c)
+[Voir fighters_tir.c](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours3/code/fighters_tir.c)
 
 Compilation et exécution
 ```
@@ -193,7 +192,7 @@ Si la liste_chainee est utilisée dans queue.c et stack.c, alors il faut faire u
 En C, ce n'est pas possible d'avoir une structure générique pour copier nimporte quel structure en utilisant des types "standards". Il faut utiliser des pointeurs de types vides et size_t qui est un type défini dans les header standard (stdio).
 
 Par conséquent, pour utiliser une fonction générique dans plusieurs types de structures il faut faire:
-Voir [fonction copy_stats](code/pq_tasbinaire_struct.c).
+Voir [fonction copy_stats](code/https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours3/code/pq_tasbinaire_struct.c).
 
 ```
 void copy_stats(void *dest, const void *src, size_t size) {
