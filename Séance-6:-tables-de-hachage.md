@@ -60,7 +60,7 @@ Puis explique le concept de "taux de remplissage".
 * hachage(io) = (105 + 111) % 10 = 216 % 10 = 6
 * hachage(seb) = (115 + 101 + 98) % 10 = 314 % 10 = 4
 
-Lorsqu'on résout le hachage de ces différentes clés, on se rend compte qu'il y a 2 collisions car luc et seb occupent l'index 4 tandis que tom et io occupent tous les 2 l'index 6. Dès lors, on risque de ne pas avoir assez de place pour tous les paires (clé,valeur) à entrer.
+Lorsqu'on résout le hachage de ces différentes clés, on se rend compte qu'il y a 2 collisions car luc et seb occupent l'index 4 tandis que tom et io occupent tous les 2 l'index 6. Dès lors, on risque de ne pas avoir assez de place pour toutes les paires (clé,valeur) à entrer.
 
 **Solution avec chaînage**
 
