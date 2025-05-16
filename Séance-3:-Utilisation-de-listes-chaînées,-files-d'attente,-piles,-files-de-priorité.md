@@ -192,8 +192,6 @@ Si la liste_chainee est utilisée dans queue.c et stack.c, alors il faut faire u
 En C, ce n'est pas possible d'avoir une structure générique pour copier nimporte quel structure en utilisant des types "standards". Il faut utiliser des pointeurs de types vides et size_t qui est un type défini dans les header standard (stdio).
 
 Par conséquent, pour utiliser une fonction générique dans plusieurs types de structures il faut faire:
-Voir [fonction copy_stats](code/https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours3/code/pq_tasbinaire_struct.c).
-
 ```
 void copy_stats(void *dest, const void *src, size_t size) {
     memcpy(dest, src, size);
