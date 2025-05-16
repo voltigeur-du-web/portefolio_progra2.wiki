@@ -294,6 +294,7 @@ La hauteur d'une branche étant le nombre de noeud jusqu'au branche.
 
 
 Voir [implémentation](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/deprecate/Dict_balance.c)
+
 Exécution des tests par: `gcc -o tests_Dict_balance.out tests_Dict_balance.c Dict_balance.c && ./tests_Dict_balance.out`
 
 
