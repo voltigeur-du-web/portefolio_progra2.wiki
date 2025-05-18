@@ -169,7 +169,7 @@ Dans des conditions idéales (uniformité et faible remplissage), les opération
 - add_to_dict= O(1)
 - search_in_dict= O(1)
 - remove_from_dict= O(1) 
-- 
+
 #### Objectifs rencontrés
 * 18-Comprendre le fonctionnement d’une table de hachage 
 

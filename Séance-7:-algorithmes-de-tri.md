@@ -325,7 +325,7 @@ Cette algorithme a une complexité de `O(n * log(n))` en moyenne mais sa complex
 
 On constate une nette diminution du nombre de permutations avec cette algorithme par rapport à un bubble sort. Soit près de 24 fois moins de permutations pour un tableau avec 512 éléments. Cela est dans le même ordre de grandeur que le rapport complexité bubble sort (approx. ``n²/2``) et quick sort (approx. ``n * log(n)``):
 ```
-0.5 * n / log(n) = 256 / 9 = 28.4
+(n²/2)/(n * log(n)) = 0.5 * n / log(n) = 256 / 9 = 28.4 ~ 24
 ```
 
 Cependant, dans cette analyse empirique, je n'ai pas comptabilisé les boucles réalisées dans la fonction `swap_shift_right` dû à l'implémentation en forme de tableau. Sinon, le nombre de permutations est proche de 70000.
