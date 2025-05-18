@@ -124,11 +124,11 @@ propriétés d’une Queue).
 #### Exercice
 > Examinez le code "coffre_fort.c" qui vous est fourni et utilisez-le pour clarifier les éléments
 suivants :
->-Comment est définie concrètement une structure en C ? En particulier, comment la nommer,
+>- Comment est définie concrètement une structure en C ? En particulier, comment la nommer,
 comment créer un type synonyme (ou alias), comment définir des champs ?
->-Comment créer, en C, un tableau dont on ne connaît pas la taille avant l’exécution du programme ?
->-À quoi sert "malloc" ? Comment l’employer ? Que prend-il comme argument ? Que renvoie-t-il ?
->-À quoi sert "free" ? Pourquoi l’employer ? Que prend-il en argument ?
+>- Comment créer, en C, un tableau dont on ne connaît pas la taille avant l’exécution du programme ?
+>- À quoi sert "malloc" ? Comment l’employer ? Que prend-il comme argument ? Que renvoie-t-il ?
+>- À quoi sert "free" ? Pourquoi l’employer ? Que prend-il en argument ?
 
 #### Résolution
 
