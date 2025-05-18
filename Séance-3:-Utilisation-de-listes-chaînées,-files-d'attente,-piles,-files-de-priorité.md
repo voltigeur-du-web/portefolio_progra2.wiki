@@ -114,6 +114,8 @@ gcc -o fighters_tir.out fighters_tir.c pq_tasbinaire_struct.c pile_chaine.c queu
 
 ## Auto-Evaluation de la séance
 
+Voici les points qui m'ont posé plus de difficultés pour l'implémentation du jeu.
+
 ### Comment générer des fighters ?
 Je pars d'une liste de 50 fighters ayant des propriétés de combat (point de vie, vitesse, puissance ) qui est sous forme de ficher CSV. Celui-ci est chargée en mémoire dans un tableau de 50 structures `Stats_t` à chaque début de partie. Les index de ce tableau sont ajouter à une pile `available_fighters` qui renseigne les combatants disponibles pour un tirage (initial ou de retour dans la partie).
 
