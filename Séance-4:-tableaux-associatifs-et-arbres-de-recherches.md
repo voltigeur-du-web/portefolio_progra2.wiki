@@ -59,12 +59,12 @@
 * Créer dictionnaire
   * Pas de condition
   * Crée un T.A. vide (allocation mémoire)
-* Détruite dictionnaire (T.A.)
+* Détruire dictionnaire (T.A.)
   * Condition: un T.A. est initialisé (vide ou non)
   * Libère la mémoire de tous les éléments inclus dans le T.A. et le T.A. lui-même
 * Ajouter(TA,[valeur d'entier,clé - chaîne de caractères])
   * Condition: un T.A. est initialisé (vide ou non) ; la clé n'existe pas dans le T.A.
-  * Ajoute et ordonner par clé dans la structure T.A. une paire d'élément défini par un entier et une clé
+  * Ajoute et ordonne par clé dans la structure T.A. une paire d'élément défini par un entier et une clé
 * Rechercher (TA, clé)
   * Condition: un T.A. est initialisé non vide ; la clé existe dans le T.A.
   * Retourne la valeur de l'entier correspondant à sa clé (si celle-ci existe)
@@ -78,7 +78,6 @@
 #### Objectifs rencontrés
 * 6-Être capable d’implémenter concrètement un ADT donné, de plusieurs manières
 * 15-Écrire une spécification formelle d’un nouvel ADT
-
 
 ### 1.2 Définition formelle du T.A.
 #### Exercice
@@ -175,7 +174,20 @@ Pour un arbre équilibré, il faut une complexité ~ logarithme 2 de n+1 pour ef
 > insérer(‘f’,5), insérer (‘e’, 8), insérer (‘d’, 10), insérer(‘b’,11), insérer(‘a’,15). Que remarquez-vous ? Est-ce que l’arbre créé est toujours aussi efficace ?
 > 
 #### Résolution
-Non car ici à chaque insertion s'ajoute à la branche gauche. Par conséquent, l'arbre a 5 niveaux pour 5 éléments. La complexité est `O(n)`
+```
+          (‘g’, 4)
+          /
+        (‘f’, 5)
+        /
+      (‘e’, 8)
+      /
+    (‘d’, 10)
+    /
+  (‘b’,11)
+  /
+(‘a’,15)
+```
+Non car ici à chaque insertion s'ajoute à la branche gauche. Au final, l'arbre a 6 niveaux pour ses 6 éléments. La complexité est `O(n)` au lien de `O(log(n))`.
 
 #### Objectifs rencontrés
 * 16-Comprendre et employer un arbre binaire de recherche équilibré
@@ -291,7 +303,6 @@ Chaque noeud de l'arbre contient un couple clé - valeur
 Si une branche de l'arbre est plus remplie alors l'arbre est déséquilibré. On considère un déséquilibre lorsque la hauteur d'un arbre entre deux branches "siblings" dépasse 2. 
 
 La hauteur d'une branche étant le nombre de noeud jusqu'au branche.
-
 
 Voir [implémentation](https://github.com/voltigeur-du-web/portefolio_progra2/blob/master/cours4/deprecate/Dict_balance.c)
 
