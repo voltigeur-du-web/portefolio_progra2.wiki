@@ -66,16 +66,16 @@ Lorsqu'on résout le hachage de ces différentes clés, on se rend compte qu'il 
 
 Pour éviter le refus d'insertion dans une table de hachage en cas de collision (i.e. deux clé partageant le même index), on peut implémenter une liste simplement chaînée. De ce fait, le premier élément avec l'index serait l'`head` de la liste chaînée tandis que le second serait juste ajoutée à la liste chaînée. 
 
-Le taux de remplissage est la proportion du nombre d'index utilisé sur le nombre total d'index disponible. Avec cette méthode de chaînage, le taux de remplissage n'est pas à garder à vue que la table est peut être étendue pour chaque index. Par contre, la complexité ne sera plus constante mais égale à la taille des chaines.
+Le taux de remplissage est la proportion du nombre d'index utilisé sur le nombre total d'index disponible. Avec cette méthode de chaînage, il n'y a pas de risque que la table soit saturée. Par contre, la complexité ne sera plus constante mais égale à la taille moyenne des chaines pour chaque index.
 
 **Solution avec adressage ouvert**
 
 Contrairement à la solution avec chaînage, l'adressage ouvert permet de stocker les collisions directement dans la table de hachage à une position libre. Pour cette implémentation, le taux de remplissage de la table est à garder à vue car il faut pouvoir étendre la table si un seuil de remplissage pré-défini est dépassé (typiquement 2/3).
 
-Agrandir la table si celle-ci dépasse le taux de remplissage serait assez complexe car il faut:
+Agrandir la table si celle-ci dépasse le taux de remplissage est assez lourd car il faut:
 - Étendre l'allocation de la table en mémoire
 - Changer la fonction de hachage
-- Réattribuer change entrée de la table actuel dans la nouvelle table 
+- Réattribuer chaque entrée de la table actuel dans la nouvelle table 
 
 #### Objectifs rencontrés
 * 18-Comprendre le fonctionnement d’une table de hachage 
