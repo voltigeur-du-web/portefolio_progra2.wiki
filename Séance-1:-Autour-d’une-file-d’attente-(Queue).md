@@ -156,8 +156,9 @@ int main(){
 }
 ```
 
-* Déclaration d'un tableau via pointeur et allocation de la mémoire du tas via fonction `malloc`
-* Ne pas oublier de libérer la mémoire en fin de programme avec `free(mytab)`
+* La fonction `malloc` permet la déclaration d'un tableau via pointeur et son allocation en mémoire dans le tas. Elle prend la taille de la structure comme argument. Généralement, `sizeof` est utilisé comme fonction pour décrire la taille d'une structure. Si on a plusieurs structure de ce type, on multiple cette taille par le nombre d'éléments semblables.
+* La fonction `free` permet de libérer l'objet alloué en mémoire en précisant son pointeur comme argument. 
+* Chaque `malloc` doit avoir son `free` correspondant pour éviter les problèmes de fuite de mémoire.
 * Bonne pratique: Indiquer explicitement que le pointeur n'est plus utilisé
 
 #### Objectifs rencontrés
@@ -187,15 +188,20 @@ Une liste chaînée simple est constituée de noeuds où chaque noeud contient u
 La chaîne est une sorte de structure récursive où un noeud fait référence à un noeud via son pointeur. 
 
 ```
-typedef struct chaine_s{
+// Déclaration d'une structure
+struct chaine{
     char *nom;
     char *prenom;
     int age;
-    int* next;
-    struct chaine_s *next;
-} chaine_s;
+    struct chaine* next;
+};
+// Attribution d'un alias vers le pointeur de cette structure
+typedef struct chaine* chaine_t;
 ```
-Voir [listes_chainees.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.c) et [listes_chainees.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.h)
+Voir [listes_chainees.c](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.c) et [listes_chainees.h](https://github.com/voltigeur-du-web/portefolio_progra2/tree/master/cours1/code/listes_chainees.h). Notez que 3 types de chaîne sont implémentés dans el fichier:
+* Liste chaînée simple: `SC_List`
+* Liste chaînées double: `DC_List`
+* Liste chaînées double circulaire: `DC_Circ_List`
 
 #### Objectifs rencontrés
 * 1-Se remettre à flot avec les concepts de base du C vus au précédent quadrimestre : types,
