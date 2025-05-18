@@ -126,7 +126,7 @@ Lorsqu'un fighter est sélectionné, il est placé dans une file de priorité `p
 ### Comment positionner et déplacer les fighters dans un espace ?
 Une carte de l'arène carrée de taille (`MAX_X` +2) x (`MAX_Y` + 2) est générée sous forme d'un tableau à deux dimensions. Cette carte renseigne le nombre de fighters dans chaque case. Par convention, les cases de la bordure de la carte (zone inaccessible de l'arène) sont égale à 1 tandis que les cases de l'intérieur sont égales à 0 en l'absence de fighters.
 
-A chaque positionnement ou déplacement, on interrogera cette carte pour voir si la case où souhaite déplacé un fighter est libre (valeur == 0). 
+A chaque positionnement ou déplacement, on interrogera cette carte pour voir si la case où on souhaite déplacer un fighter est libre (valeur == 0). 
 
 Lors d'un déplacement, si toutes les cases autour du fighter sont prises (valeurs > 0) alors il reste à sa position. Sinon, il choisit une des cases libres adjacentes au hasard.
 
